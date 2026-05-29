@@ -1,0 +1,6 @@
+{
+  "name": "고객상담 챗봇",
+  "description": "28년 경력의 상담 설계자가 기획한 제품 매뉴얼, 고장 수리, 대리점 연결 등 고객 문의를 정확히 분류하여 안내하는 전문 인공지능 고객상담 챗봇 서비스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
